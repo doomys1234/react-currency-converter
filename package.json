@@ -2,7 +2,7 @@
   "name": "react-currency-converter",
   "version": "0.1.0",
   "private": true,
-   "homepage": "https://doomys1234.github.io/react-currency-converter",
+  "homepage": "https://doomys1234.github.io/react-currency-converter",
   "dependencies": {
     "@emotion/react": "^11.9.3",
     "@emotion/styled": "^11.9.3",
@@ -22,9 +22,9 @@
   },
   "scripts": {
     "predeploy": "npm run build",
-   "deploy": "gh-pages -d build",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "deploy": "gh-pages -d build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
